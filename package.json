@@ -1,0 +1,38 @@
+{
+  "name": "glm-ocr-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the glm-ocr.com OCR API: local images and PDFs to Markdown, tables and LaTeX. Independent service, not run by Z.ai.",
+  "license": "MIT",
+  "author": "glm-ocr.com",
+  "type": "module",
+  "homepage": "https://glm-ocr.com/mcp-server",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ocr",
+    "pdf",
+    "markdown",
+    "latex",
+    "glm-ocr"
+  ],
+  "bin": {
+    "glm-ocr-mcp": "./dist/index.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build",
+    "test": "npm run build && node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.8.3"
+  }
+}
